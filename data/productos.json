@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "nombre": "Torta Matilda",
+    "precio": 15000,
+    "img": "img/Matilda.jpeg"
+  },
+  {
+    "id": "2",
+    "nombre": "Copas Dulces",
+    "precio": 4500,
+    "img": "img/copas.jpeg"
+  },
+  {
+    "id": "3",
+    "nombre": "Cupcakes",
+    "precio": 3500,
+    "img": "img/cupcakes.jpeg"
+  }
+]

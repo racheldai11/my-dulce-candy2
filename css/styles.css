@@ -1,0 +1,493 @@
+/* RESET BÁSICO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #5a4a4e;
+  background-color: #ffffff;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* HEADER Y NAVEGACIÓN */
+header {
+  background-color: #ffffff;
+  padding: 1rem 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #fce4ec;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo a {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-family: "Pacifico", cursive;
+  font-size: 1.6rem;
+  color: #e96a96;
+  text-decoration: none;
+}
+
+.logo img {
+  height: 65px;
+  width: auto;
+  display: block;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: #7d6b70;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: color 0.3s;
+}
+
+.nav-list a:hover {
+  color: #e96a96;
+}
+
+.btn-mini {
+  background-color: #f48fb1;
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.btn-mini:hover {
+  background-color: #e96a96;
+}
+
+/* PORTADA PRINCIPAL (HERO) */
+.hero {
+  background: linear-gradient(135deg, #ffeef4 0%, #ffd6e5 100%);
+  padding: 4rem 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.hero-texto {
+  flex: 1;
+  max-width: 550px;
+}
+
+.subtitulo-hero {
+  color: #e96a96;
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+}
+
+.hero-texto h1 {
+  font-family: "Archivo Black", sans-serif;
+  font-size: 3.2rem;
+  color: #e96a96;
+  line-height: 1.1;
+  margin: 0.5rem 0 1rem;
+}
+
+.hero-texto p {
+  color: #7d6b70;
+  margin-bottom: 1.8rem;
+}
+
+.btn-rosa {
+  display: inline-block;
+  background-color: #f48fb1;
+  color: white;
+  text-decoration: none;
+  padding: 0.8rem 2rem;
+  border-radius: 6px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background-color 0.3s;
+}
+
+.btn-rosa:hover {
+  background-color: #e96a96;
+}
+
+.hero-imagen {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-imagen img {
+  width: 100%;
+  max-width: 420px;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 50% 50% 20px 20px;
+  border: 8px solid #ffffff;
+  box-shadow: 0 10px 25px rgba(233, 106, 150, 0.2);
+}
+
+/* CINTA PROMOCIONAL */
+.cinta-promo {
+  background-color: #f48fb1;
+  color: white;
+  text-align: center;
+  padding: 0.6rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* TÍTULOS DE SECCIÓN */
+h2 {
+  font-family: "Archivo Black", sans-serif;
+  text-align: center;
+  color: #e96a96;
+  font-size: 1.8rem;
+  margin-bottom: 2.5rem;
+  letter-spacing: 1px;
+}
+
+/* SECCIÓN PRODUCTOS (FLEXBOX) */
+.seccion-productos {
+  background-color: #fff5f8;
+  padding: 4rem 5%;
+}
+
+.contenedor-cards {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card-producto {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 1.2rem;
+  width: 260px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(233, 106, 150, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-producto img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.card-producto h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #5a4a4e;
+}
+
+.card-producto .precio {
+  color: #e96a96;
+  font-weight: 700;
+  margin: 0.4rem 0 1rem;
+}
+
+.btn-rosa-chico {
+  background-color: #f48fb1;
+  color: white;
+  text-decoration: none;
+  padding: 0.4rem 1.2rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background-color 0.3s;
+}
+
+.btn-rosa-chico:hover {
+  background-color: #e96a96;
+}
+
+/* SECCIÓN CARRITO */
+.seccion-carrito {
+  background-color: #fff5f8;
+  padding: 4rem 5%;
+  min-height: 75vh;
+}
+
+.carrito-vacio {
+  background-color: #ffffff;
+  border: 2px solid #ffd6e5;
+  border-radius: 16px;
+  padding: 2.5rem 3rem;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #7d6b70;
+}
+
+.acciones-carrito {
+  display: flex;
+  justify-content: center;
+  margin-top: 2.5rem;
+}
+
+.btn-vaciar {
+  background-color: #ffffff;
+  color: #e96a96;
+  border: 2px solid #e96a96;
+  padding: 0.8rem 1.8rem;
+  border-radius: 30px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-vaciar:hover {
+  background-color: #e96a96;
+  color: #ffffff;
+}
+
+/* SECCIÓN RESEÑAS (CSS GRID) */
+.seccion-resenas {
+  padding: 4rem 5%;
+  background-color: #ffffff;
+}
+
+.grid-resenas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card-resena {
+  background-color: #fff5f8;
+  border: 2px solid #ffd6e5;
+  border-radius: 16px;
+  padding: 1.8rem 1.4rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.etiqueta-resena {
+  display: inline-block;
+  background-color: #f48fb1;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  margin-bottom: 1rem;
+  align-self: center;
+}
+
+.card-resena p {
+  font-size: 0.9rem;
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.card-resena h4 {
+  color: #e96a96;
+  font-weight: 700;
+}
+
+/* SECCIÓN CONTACTO */
+.seccion-contacto {
+  background-color: #f48fb1;
+  color: white;
+  padding: 4rem 5%;
+  text-align: center;
+  min-height: 75vh;
+}
+
+.seccion-contacto h2 {
+  color: white;
+  margin-bottom: 0.5rem;
+}
+
+.seccion-contacto > p {
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+.formulario-contacto {
+  max-width: 550px;
+  margin: 0 auto;
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.campo {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.campo label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+}
+
+.campo input,
+.campo textarea {
+  padding: 0.75rem;
+  border: none;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.btn-enviar {
+  width: 100%;
+  padding: 0.9rem;
+  background-color: #d84b7e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background-color 0.3s;
+}
+
+.btn-enviar:hover {
+  background-color: #b83766;
+}
+
+/* BOTONES FLOTANTES DE REDES (WHATSAPP E INSTAGRAM) */
+.redes-flotantes {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 200;
+}
+
+.btn-flotante {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.btn-flotante:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.btn-flotante.wsp {
+  background-color: #25d366;
+}
+
+.btn-flotante.ig {
+  background: linear-gradient(
+    45deg,
+    #f09433,
+    #e6683c,
+    #dc2743,
+    #cc2366,
+    #bc1888
+  );
+}
+
+/* FOOTER */
+footer {
+  background-color: #e96a96;
+  color: white;
+  text-align: center;
+  padding: 1.2rem;
+  font-size: 0.85rem;
+}
+
+/* MEDIA QUERIES (TABLETS Y CELULARES) */
+@media (max-width: 900px) {
+  .grid-resenas {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 650px) {
+  header {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.8rem;
+  }
+
+  .hero-texto h1 {
+    font-size: 2.2rem;
+  }
+
+  .grid-resenas {
+    grid-template-columns: 1fr;
+  }
+
+  .formulario-contacto {
+    padding: 1.2rem;
+    width: 100%;
+  }
+}
